@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel = "stylesheet" href = "style.css">
+   <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Alfa+Slab+One&family=Archivo+Black&family=Audiowide&family=Caprasimo&family=Chewy&family=Creepster&family=Goldman:wght@400;700&family=Jost:ital,wght@0,100..900;1,100..900&family=Kaushan+Script&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Lobster+Two:ital,wght@0,400;0,700;1,400;1,700&family=Passion+One:wght@400;700;900&family=Patrick+Hand&family=Permanent+Marker&family=Playball&family=Rock+Salt&family=Rubik+Dirt&family=Zen+Dots&display=swap" rel="stylesheet">
+    <title>Project 1</title>
+
+</head>
+
+<body>
+
+            
+<nav>
+
+    <div class="hamburger" id="hamburger">
+    ☰
+  </div>
+
+    <!-- Sidebar (mobile only) -->
+  <div class="side-menu" id="sideMenu">
+    <span class="close-btn" id="closeBtn">&times;</span>
+    <a href="#">Home</a>
+    <a href="#">Store</a>
+    <a href="#">About Us</a>
+    <a href="#">FAQ</a>
+  </div>
+
+
+ 
+
+  <!-- Normal horizontal menu (desktop only) -->
+  <div class="menu" id="menu">
+    <a href="#">Home</a>
+    <a href="#">Store</a>
+    <a href="#">About Us</a>
+    <a href="#">FAQ</a>
+  </div>
+
+  
+         <div class = icon>
+            <h1><img src = "man.png" width = 50px; height = 50px;></h1>
+             <a href = "#"><button>Order</button></a>
+        </div>
+
+        
+
+
+  <!-- Hamburger button (lalabas lang sa mobile) -->
+
+
+
+       <script>
+  const hamburger = document.getElementById("hamburger");
+  const sideMenu = document.getElementById("sideMenu");
+  const closeBtn = document.getElementById("closeBtn");
+  const whole = document.querySelector(".whole"); // kunin yung div na may class="whole"
+
+  // Open menu
+  hamburger.addEventListener("click", () => {
+    sideMenu.style.width = "250px";
+    whole.classList.add("blurred"); // lagay blur
+  });
+
+  // Close menu
+  closeBtn.addEventListener("click", () => {
+    sideMenu.style.width = "0";
+    whole.classList.remove("blurred"); // tanggal blur
+  });
+</script>
+
+
+</nav>
+
+
+
+
+   
+
+
+    <section class = "home">
+
+        <div class = upper>
+
+        <div class = "title">
+
+            <h1>The Fastest Pizza <br>
+               <span class = image>Delivery in <img src = "delivery.png"></span>  <br>
+               <span id = orange>Anywhere City</span> 
+            </h1>
+
+            <p>Experience Lightning-Fast Pizza Delivery Today!</p>
+
+            <div class = buttons>
+                <button id = order>Order Now</button>
+                 <button id = how><img src = "play.png" width="50px" height = 50px;>How to Order</button>
+                
+            </div>
+
+        </div>
+
+        <div class = "logo">
+            <img src = "pizza.avif" width = 500px; height  = auto;>
+
+        </div>
+
+        </div>
+
+
+
+    </section>
+
+
+    <section>
+
+        <div class = "lower">
+
+            <div class = "informations">
+
+                <div class = "fast_delivery">
+
+                    <div class = "image">
+                        <img src = "fast.png" width = 100px height = 100px>
+                    </div>
+
+                    <div class = desc>
+                    <h1>Fast Delivery</h1>
+                    <p>Bringing what you need, faster than ever.</p>
+                    </div>
+
+                </div>
+
+
+                <div class = "fresh_pizza">
+
+                    <div class = "image">
+                        <img src = "fresh.png" width = 100px height = 100px>
+                    </div>
+
+                    <div class = desc>
+                    <h1>Fresh Pizza</h1>
+                    <p>Oven-fresh pizza loaded with flavor in every bite.</p>
+                    </div>
+
+                </div>
+
+
+
+
+                 <div class = "free_delivery">
+
+                    <div class = "image">
+                        <img src = "free.png" width = 100px height = 100px>
+                    </div>
+
+                    <div class = desc>
+                    <h1>Free Delivery</h1>
+                    <p>Enjoy your favorites delivered to your door with no extra cost.</p>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+    </section>
+
+
+</body>
+
+
+</html>
